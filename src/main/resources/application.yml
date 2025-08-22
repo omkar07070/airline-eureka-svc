@@ -1,0 +1,13 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: airline-eureka-svc
+
+eureka:
+  client:
+    register-with-eureka: false   # Don’t register the server itself
+    fetch-registry: false
+  server:
+    wait-time-in-ms-when-sync-empty: 0
